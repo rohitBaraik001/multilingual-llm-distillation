@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+# Credentials and machine-specific files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+metadata.yml
+.DS_Store
+# Models and generated outputs
+outputs/
+checkpoints/
+final_student/
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+*.log
+# Course data and raw predictions
+data/
+predictions_*.jsonl
+results/
